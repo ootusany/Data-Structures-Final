@@ -125,6 +125,21 @@ python main.py --help
 
 ### Example Commands
 
+**Predict the risk of a new patient by manually entering their information:**
+
+```bash
+python main.py --new-patient
+```
+
+The program prompts the user to enter the patient's age, blood pressure,
+heart rate, previous admissions, length of stay, chronic conditions,
+and ICD diagnosis code.
+
+The custom decision tree evaluates these attributes and returns one
+final risk classification: Low Risk, Moderate Risk, or High Risk.
+
+The patient does not need to exist in the original dataset.
+
 Filter patients between ages 65 and 80:
 
 ```bash
