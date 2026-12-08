@@ -89,19 +89,21 @@ The decision rules were manually selected based on the weighted scoring system u
 The main algorithm used for prediction is recursive traversal(top down).This is similar to preorder traversal because the parent node is evaluated before its children. However, instead of visiting both subtrees, the algorithm follows only one path from the root to a leaf node, resulting in a worst-case time complexity of O(h), where h is the height of the tree.
 
 ## Project Files
+## Project Files
 
 | File | Purpose |
-| generate_data.py | Generates synthetic patient records. |
-| patients_data.csv | Contains the patient dataset. |
-| cohort_filter.py | Loads and filters patient records. |
-| decision_tree.py | Implements the custom decision tree. |
-| test_decision_tree.py | Contains the unit tests. |
-| sklearn_tree.py | Compares the custom tree with scikit-learn. |
-| benchmark.py | Measures and plots prediction runtimes. |
-| main.py | Combines filtering and risk prediction. |
-| benchmark_results.csv | Stores benchmark results. |
-| runtime_comparison.png | Graph of benchmark results. |
-| requirements.txt | Lists required libraries. |
+| --- | --- |
+| `main.py` | Runs the main application, including filtering and risk prediction. |
+| `generate_data.py` | Generates 50,000 synthetic patient records. |
+| `patients_data.csv` | Stores the synthetic patient dataset. |
+| `cohort_filter.py` | Loads and filters patient records based on selected attributes. |
+| `decision_tree.py` | Implements the custom binary decision tree and recursive prediction methods. |
+| `test_decision_tree.py` | Contains the 30 unit tests for the custom decision tree. |
+| `sklearn_tree.py` | Compares the custom decision tree with scikit-learn. |
+| `benchmark.py` | Measures and plots prediction runtimes. |
+| `benchmark_results.csv` | Stores the performance benchmarking results. |
+| `runtime_comparison.png` | Visualizes the runtime comparison between both decision trees. |
+| `requirements.txt` | Lists the required Python libraries. |
 
 ## How to Run the Project
 
@@ -203,6 +205,7 @@ Variables:
 - k = Number of filtering conditions
 
 | Operation | Time Complexity | Space Complexity |
+| --- | --- | --- |
 | Evaluate a node | O(1) | O(1) |
 | Predict one patient | O(h) | O(h) |
 | Batch prediction | O(Nh) | O(N + h) |
