@@ -123,7 +123,7 @@ View all available command-line arguments:
 python main.py --help
 ```
 
-### Example Commands
+### Example Commands(What my program can do):
 
 **Predict the risk of a new patient by manually entering their information:**
 
